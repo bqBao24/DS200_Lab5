@@ -1,0 +1,12 @@
+{
+    "timestamp": 1780889110.7867892,
+    "person_count": 1,
+    "bboxes": [
+        {
+            "width": 575,
+            "height": 399,
+            "x": 57,
+            "y": 79
+        }
+    ]
+}
